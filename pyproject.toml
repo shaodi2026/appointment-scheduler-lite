@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "appointment-scheduler-lite"
+version = "0.1.0"
+description = "Zero-dependency shift roster generation and appointment scheduling for service businesses"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "appointment-scheduler-lite contributors" }]
+keywords = ["scheduling", "rostering", "appointments", "shift-planning"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
